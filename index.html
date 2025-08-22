@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page Demo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="font-sans bg-gray-50 text-gray-800">
+
+    <!-- Navbar -->
+    <header class="bg-white shadow-md fixed w-full top-0 left-0 z-50">
+      <div class="max-w-7xl mx-auto flex items-center justify-between p-4">
+        <h1 class="text-2xl font-bold text-indigo-600">Ality</h1>
+        <nav class="hidden md:flex space-x-6">
+          <a href="#home" class="hover:text-indigo-600">Home</a>
+          <a href="#about" class="hover:text-indigo-600">About</a>
+          <a href="#services" class="hover:text-indigo-600">Services</a>
+          <a href="#contact" class="hover:text-indigo-600">Contact</a>
+        </nav>
+        <button id="menu-btn" class="md:hidden text-2xl focus:outline-none">
+          ☰
+        </button>
+      </div>
+      <div id="menu" class="hidden md:hidden bg-white px-4 pb-4 space-y-2 shadow">
+        <a href="#home" class="block hover:text-indigo-600">Home</a>
+        <a href="#about" class="block hover:text-indigo-600">About</a>
+        <a href="#services" class="block hover:text-indigo-600">Services</a>
+        <a href="#contact" class="block hover:text-indigo-600">Contact</a>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+   <!-- Hero Section -->
+<section id="home" class="h-screen flex items-center justify-center bg-cover bg-center relative text-white text-center px-6" style="background-image: url('https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');">
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/50"></div>
+  
+  <div class="relative z-10">
+    <h2 class="text-4xl md:text-6xl font-bold mb-6">Build Your Dream Website</h2>
+    <p class="mb-6 text-lg md:text-xl">Modern, responsive, and tailored for your business.</p>
+    <a href="#contact" class="bg-white text-indigo-600 px-6 py-3 rounded-full font-semibold shadow hover:bg-gray-200">Get Started</a>
+  </div>
+</section>
+
+    <!-- About Section -->
+    <section id="about" class="max-w-7xl mx-auto py-20 px-6">
+      <h3 class="text-4xl font-bold text-center mb-12">About Us</h3>
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <img src="https://plus.unsplash.com/premium_photo-1661277604122-4324e519402a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="About Image" class="rounded-xl shadow-lg" />
+        <p class="text-gray-600 text-lg leading-relaxed">
+          We specialize in creating visually stunning and highly functional websites 
+          that help businesses grow online. Our focus is on <span class="text-indigo-600 font-semibold">quality</span>, 
+          <span class="text-indigo-600 font-semibold">speed</span>, and 
+          <span class="text-indigo-600 font-semibold">user-friendly designs</span>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="bg-gray-100 py-20 px-6">
+      <h3 class="text-4xl font-bold text-center mb-12">Our Services</h3>
+      <div class="grid gap-10 md:grid-cols-3 max-w-7xl mx-auto">
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition text-center">
+          <img src="https://media.istockphoto.com/id/2205982417/photo/web-ui-ux-design-web-development-concept-a-web-developer-works-on-a-website-surrounded-by.jpg?s=2048x2048&w=is&k=20&c=Va6LBWp6plPdsebmEi7gxFPrDvMeXdGiUhZnvAuHlP8=" alt="Web Design" class="mx-auto mb-4 rounded-lg shadow-md"/>
+          <h4 class="text-xl font-semibold mb-2">Web Design</h4>
+          <p class="text-gray-600">Modern, responsive, and eye-catching designs for any business.</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition text-center">
+          <img src="https://media.istockphoto.com/id/2166408604/photo/group-adult-asia-male-female-freelance-typing-write-prompt-ai-bot-it-app-smart-program-nomad.jpg?s=2048x2048&w=is&k=20&c=foLqvdeLBGFuj0rNXLGMuvdvQNeAjCv1HpVzpGaDjug=" alt="Development" class="mx-auto mb-4 rounded-lg shadow-md"/>
+          <h4 class="text-xl font-semibold mb-2">Development</h4>
+          <p class="text-gray-600">Custom-built websites using latest technologies for speed and reliability.</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition text-center">
+          <img src="https://media.istockphoto.com/id/2190154430/photo/it-support-customer-service-concept-computer-engineer-technician-coding-on-laptop-computer.jpg?s=2048x2048&w=is&k=20&c=c7vykbOaFeMg7ONkW6Mz-LuxAdBivcXGWqL167adzJI=" alt="Maintenance" class="mx-auto mb-4 rounded-lg shadow-md"/>
+          <h4 class="text-xl font-semibold mb-2">Maintenance</h4>
+          <p class="text-gray-600">Ongoing updates, support, and hosting to keep your site running smoothly.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="max-w-7xl mx-auto py-20 px-6">
+      <h3 class="text-4xl font-bold text-center mb-12">Contact Us</h3>
+      <form class="max-w-xl mx-auto space-y-6">
+        <input type="text" placeholder="Your Name" class="w-full p-4 border rounded-lg focus:outline-none focus:ring focus:ring-indigo-400"/>
+        <input type="email" placeholder="Your Email" class="w-full p-4 border rounded-lg focus:outline-none focus:ring focus:ring-indigo-400"/>
+        <textarea placeholder="Your Message" rows="4" class="w-full p-4 border rounded-lg focus:outline-none focus:ring focus:ring-indigo-400"></textarea>
+        <button class="bg-indigo-600 text-white px-8 py-4 rounded-full hover:bg-indigo-700 w-full font-semibold">Send Message</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <!-- Footer -->
+<footer class="bg-gray-900 text-white py-6 mt-12">
+  <div class="container mx-auto flex flex-col md:flex-row items-center justify-between px-6">
+    
+    <!-- Left Side -->
+    <p class="text-sm">&copy; 2025 Abdullah | All Rights Reserved</p>
+    
+    <!-- Right Side: Social Icons -->
+    <div class="flex space-x-6 mt-4 md:mt-0">
+      <!-- WhatsApp -->
+      <a href="https://wa.me/923303482334" target="_blank" class="hover:text-green-400 transition">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M12 2C6.486 2 2 6.107 2 11.5c0 1.995.635 3.854 1.707 5.398L2 22l5.303-1.693A10.46 10.46 0 0012 21c5.514 0 10-4.107 10-9.5S17.514 2 12 2zm0 17.917c-1.769 0-3.518-.495-5.025-1.43l-.36-.216-3.154.999 1.029-3.063-.236-.373A8.015 8.015 0 014 11.5C4 7.364 7.589 4 12 4s8 3.364 8 7.5-3.589 7.417-8 7.417zm4.329-5.644c-.237-.118-1.401-.692-1.619-.77-.218-.079-.377-.118-.536.118-.159.236-.615.77-.754.928-.139.158-.278.178-.515.059-.237-.118-1-.369-1.905-1.176-.704-.627-1.18-1.402-1.319-1.639-.139-.236-.015-.364.104-.482.106-.105.237-.277.356-.415.118-.139.158-.237.237-.395.079-.158.04-.296-.02-.414-.059-.118-.536-1.298-.735-1.775-.192-.461-.387-.398-.536-.405-.139-.007-.296-.009-.455-.009s-.414.059-.633.296c-.218.236-.83.811-.83 1.977s.85 2.293.968 2.451c.118.158 1.674 2.557 4.06 3.586.568.245 1.012.392 1.357.502.57.181 1.089.156 1.499.095.457-.068 1.401-.571 1.598-1.123.197-.552.197-1.025.138-1.123-.059-.099-.216-.158-.454-.276z"/>
+        </svg>
+      </a>
+
+      <!-- LinkedIn -->
+      <a href="www.linkedin.com/in/abdullah-naeem-772b412a2" target="_blank" class="hover:text-blue-400 transition">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.762 2.239 5 5 5h14c2.762 0 5-2.238 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.783-1.75-1.75s.784-1.75 1.75-1.75 1.75.783 1.75 1.75-.784 1.75-1.75 1.75zm13.5 11.268h-3v-5.356c0-1.276-.025-2.918-1.778-2.918-1.78 0-2.052 1.388-2.052 2.822v5.452h-3v-10h2.881v1.367h.041c.401-.759 1.378-1.559 2.837-1.559 3.036 0 3.595 2.003 3.595 4.604v5.588z"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+
+    <!-- JS for Hamburger Menu -->
+    <script>
+      const btn = document.getElementById("menu-btn");
+      const menu = document.getElementById("menu");
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>
